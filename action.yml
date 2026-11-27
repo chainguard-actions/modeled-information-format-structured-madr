@@ -1,9 +1,11 @@
 name: 'Structured MADR Validator'
 description: 'Validates Architectural Decision Records against the Structured MADR specification'
 author: 'zircote'
+
 branding:
   icon: 'check-circle'
   color: 'green'
+
 inputs:
   path:
     description: 'Path to the directory containing ADR files (relative to repository root)'
@@ -25,6 +27,7 @@ inputs:
     description: 'Fail the workflow if validation errors are found'
     required: false
     default: 'true'
+
 outputs:
   valid:
     description: 'Whether all ADRs passed validation'
@@ -41,6 +44,7 @@ outputs:
   warnings:
     description: 'Number of warnings generated'
     value: ${{ steps.validate.outputs.warnings }}
+
 runs:
   using: 'composite'
   steps:
@@ -65,10 +69,12 @@ runs:
       uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
       with:
         node-version: '20'
+
     - name: Install dependencies
       shell: bash
       working-directory: ${{ github.action_path }}
       run: npm ci --ignore-scripts
+
     - name: Run validation
       id: validate
       shell: bash
