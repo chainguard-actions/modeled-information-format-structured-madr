@@ -4,9 +4,13 @@
   "version": "v2.0.0",
   "commit_sha": "19fdad8f7ac6a489be6110dd9792be4a383eb3c8",
   "url": "https://github.com/zircote/structured-madr",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
   "harden_agent_version": "2",
-  "dependency_fingerprint": "sha256:1e84fdd46cb5df721255b8797b8a7410dc23367d23d28db06b174b51e69a7be1"
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/modeled-information-format/structured-madr/v2.0.0/sha256-841a5fe74b0c87f1e78986ccc08b0902142da77118175996458b50cd0a4b5279.tar.gz",
+    "sha256": "841a5fe74b0c87f1e78986ccc08b0902142da77118175996458b50cd0a4b5279",
+    "size_bytes": 722878
+  }
 }
